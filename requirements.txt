@@ -1,0 +1,10 @@
+# Core dependencies
+PySide6>=6.7
+requests>=2.31
+python-dotenv>=1.0
+psutil>=5.9
+
+# Optional features (install separately when needed):
+# PDF knowledge import:       pip install pypdf
+# Speech recognition:         pip install SpeechRecognition PyAudio
+# Spoken responses:           pip install pyttsx3
